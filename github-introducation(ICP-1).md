@@ -53,7 +53,7 @@ Sai Haneesh Tanneru
 
 * The angular repository is added to my remote repository.
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Documentation/11.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Documentation/10.PNG)
 
 ### 8. Create a branch for your repo and make a pull request
 
