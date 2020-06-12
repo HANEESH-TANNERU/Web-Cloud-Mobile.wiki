@@ -1,15 +1,17 @@
-# #Name: **Sai Haneesh Tanneru**
-**# Class ID: 37**
-**# Lesson Overview:**
+ #Name: **Sai Haneesh Tanneru**
+** Class ID: 37**
+**Lesson Overview:**
 Introduction and discussion on HTML and CSS.
 
-**# Use Case Description:**
+**Use Case Description:**
 Simple HTML Page, Google Homepage
 
-**# Programming elements:**
+**Programming elements:**
 HTML, CSS
 
 1. In the first question they asked us to create a new html page.
+
+The first three images consists of the html code. This consists of paragraphs, headings, scan and div .redirected website links and also youtube link
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/1.PNG)
 
@@ -17,7 +19,12 @@ HTML, CSS
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/3.PNG)
 
+
+The obtained output is as follows :
+
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/4.PNG)
+
+The image is redirected to the link:
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/5.PNG)
 
@@ -33,6 +40,7 @@ HTML, CSS
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/10.PNG)
 
+The obtained output is as follows:
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/11.PNG)
 
 3.
