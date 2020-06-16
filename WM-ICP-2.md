@@ -67,5 +67,5 @@ References:
 
 1. https://bulbapedia.bulbagarden.net/wiki/Fire_(type)
 2. https://bulbapedia.bulbagarden.net/wiki/Water_(type)
-3.https://bulbapedia.bulbagarden.net/wiki/Grass_(type)
+3. https://bulbapedia.bulbagarden.net/wiki/Grass_(type)
 4. https://www.youtube.com/user/UmbreonMystic94
