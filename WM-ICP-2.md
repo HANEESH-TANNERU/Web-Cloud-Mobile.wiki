@@ -61,3 +61,11 @@ In this question the html output is obtained. The pobtained HTML output is a  3 
 The output for the  third question is as follows:
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP2/images/14.PNG)
+
+
+References:
+
+1. https://bulbapedia.bulbagarden.net/wiki/Fire_(type)
+2. https://bulbapedia.bulbagarden.net/wiki/Water_(type)
+3.https://bulbapedia.bulbagarden.net/wiki/Grass_(type)
+4. https://www.youtube.com/user/UmbreonMystic94
