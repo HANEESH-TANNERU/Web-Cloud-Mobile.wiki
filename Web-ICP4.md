@@ -15,6 +15,8 @@ Initially I am creating a html page. The html page is interlinked to CSS and Jav
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP%204/Images/1.PNG)
 
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP%204/Images/1.1.PNG)
+
 **CSS code:**
 
 The CSS code is used for styling of the page. It can be used for styling of different parameters 
