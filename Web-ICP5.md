@@ -47,7 +47,9 @@ Todos.ts consists of application features such as save task, delete task,selecti
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP5/Images/5.PNG)
 
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP5/Images/6.PNG)
+
 
 **OUTPUT:**
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP5/Images/6.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP5/Images/7.PNG)
