@@ -4,13 +4,16 @@
 
 # **ICP 7:**
 
-**# Instructions to execute **
+** Instructions to execute **
 
 Source Code: LibraryManagementSystem
 
 **Step1:** Start the Mongo Server(Refer Installation PPT)
+
 **Step2:**Install node modules (command: 'npm install')
+
 **Step3:** Start node server (command: 'npm run start')
+
 **Step4:** Navigate to localhost (http://localhost:3000/) to display and interact with the application
 
 **Sol)** Initially i have downloaded mongoDB and also installed node modules using npm install.
