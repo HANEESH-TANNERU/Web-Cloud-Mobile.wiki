@@ -32,14 +32,14 @@ I have also downloaded the source file for LibraryManagementSystem .
 
 Outputs:
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/input1.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/1.PNG)
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/input2.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/2.PNG)
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/input3.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/3.PNG)
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/input4.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/4.PNG)
 
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/input5.PNG)
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/ICP7/Images/5.PNG)
 
 
