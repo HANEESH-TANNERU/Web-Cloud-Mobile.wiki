@@ -55,3 +55,5 @@ This is pizza_order.xml and it consists of all the layouts for the summary scree
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile-ICP2/ICP-2%20Images/output4.PNG)
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile-ICP2/ICP-2%20Images/output5.PNG)
+
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile-ICP2/ICP-2%20Images/output6.PNG)
