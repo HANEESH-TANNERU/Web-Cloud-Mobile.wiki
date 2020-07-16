@@ -1,3 +1,10 @@
+##**Name: **Sai Haneesh Tanneru
+
+## **Class ID:** 37
+
+##**Mobile ICP 3:**
+
+
 Q) Create a mobile application with the following requirements.
 
 1.The main activity should be a list of earthquakes with information.
