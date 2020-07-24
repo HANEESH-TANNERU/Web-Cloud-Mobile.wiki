@@ -117,10 +117,6 @@ Delete operation of employee details page:
 
 
 Update operation as well as delete operation for employee deails page:
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output8.JPG)
-
-
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output9.JPG)
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output10.JPG)
 
@@ -143,6 +139,7 @@ Fire base sign in page:
 
 
 Update details in fire base:
+
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output18.JPG)
 
 
@@ -153,13 +150,11 @@ Fire base database storage values:
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output20.JPG)
 
-
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output21.JPG)
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output22.JPG)
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output23.JPG)
-
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output24.JPG)
 
