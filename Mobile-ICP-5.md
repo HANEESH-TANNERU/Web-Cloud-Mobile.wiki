@@ -118,13 +118,13 @@ Delete operation of employee details page:
 
 Update operation as well as delete operation for employee deails page:
 
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output8.JPG)
+
+![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output9.JPG)
+
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output10.JPG)
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output11.JPG)
-
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output12.JPG)
-
-![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output13.JPG)
 
 ![](https://github.com/HANEESH-TANNERU/Web-Cloud-Mobile/blob/master/Mobile_ICP%205/Images/Outputs/output14.JPG)
 
